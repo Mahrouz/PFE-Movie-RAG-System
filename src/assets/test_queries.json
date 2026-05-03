@@ -1,0 +1,242 @@
+ [
+    {
+      "query": "What is the nickname for the Oswald State Maximum Security Prison?",
+      "expected_answer": "It is nicknamed OZ."
+    },
+    {
+      "query": "Which experimental section of the Oz prison does the show focus on?",
+      "expected_answer": "It focuses on Emerald City (Em City)."
+    },
+    {
+      "query": "Why is privacy not a priority in Emerald City?",
+      "expected_answer": "Because all cells have glass fronts and face inward."
+    },
+    {
+      "query": "Which ethnic and religious groups are represented in Em City?",
+      "expected_answer": "It includes Aryans, Muslims, Gangsters, Latinos, Christians, Italians, Irish, and others."
+    },
+    {
+      "query": "How did the reviewer describe the violent scenes in the series Oz?",
+      "expected_answer": "They were described as brutal, unflinching, and starting from the very first moment."
+    },
+    {
+      "query": "Which actor excelled at voice mimicry in the small British production?",
+      "expected_answer": "The actor Michael Sheen."
+    },
+    {
+      "query": "What source was used for the seamless editing in the artwork about Williams' life?",
+      "expected_answer": "It relied on Williams' diary entries."
+    },
+    {
+      "query": "How was the guard's ghost scene depicted in the BBC production?",
+      "expected_answer": "The ghost stood solid and then disappeared instead of using traditional 'dream' techniques."
+    },
+    {
+      "query": "Which characters were associated with the scenes involving location and decor?",
+      "expected_answer": "The characters Orton and Halliwell."
+    },
+    {
+      "query": "What was the reviewer's assessment of Woody Allen's summer comedy?",
+      "expected_answer": "It was considered proof that Woody Allen is still in full control of his signature style."
+    },
+    {
+      "query": "How did Scarlett Johansson appear in the light comedy film?",
+      "expected_answer": "She managed to tone down her sexy image and appeared as a vibrant, ordinary young woman."
+    },
+    {
+      "query": "What numerical rating did the reviewer give to the 'Jake and the Zombies' movie?",
+      "expected_answer": "He gave it a 3 out of 10."
+    },
+    {
+      "query": "Why did the reviewer criticize the film 'Jake'?",
+      "expected_answer": "Because of the hesitation between being a drama or a thriller, which ruined the work."
+    },
+    {
+      "query": "In which city does the movie 'Love in the Time of Money' take place?",
+      "expected_answer": "It takes place in present-day New York City."
+    },
+    {
+      "query": "What is the core theme explored by director Peter Mattei in his film?",
+      "expected_answer": "The impact of money, power, and success on human relationships and loneliness."
+    },
+    {
+      "query": "Who are the prominent actors participating in Peter Mattei's film?",
+      "expected_answer": "Steve Buscemi, Rosario Dawson, Carol Kane, and Michael Imperioli."
+    },
+    {
+      "query": "Which movie does the reviewer consider his all-time favorite?",
+      "expected_answer": "A movie about selflessness, sacrifice, and loyalty to a noble cause (praising Paul Lukas)."
+    },
+    {
+      "query": "How did the reviewer describe Bette Davis's performance in her sympathetic role?",
+      "expected_answer": "He described her as 'a delight'."
+    },
+    {
+      "query": "Which shows did the reviewer consider his childhood television heroes?",
+      "expected_answer": "The shows 'Seahunt' and 'Gunsmoke'."
+    },
+    {
+      "query": "Why does the reviewer demand the return of the 'Seahunt' series?",
+      "expected_answer": "Because he sees a need to change the pace of TV and offer underwater adventures."
+    },
+    {
+      "query": "How did the reviewer describe the decline of the famous comedy series after 1990?",
+      "expected_answer": "He described it as a total waste of time with extremely poor writing."
+    },
+    {
+      "query": "How many stars did the reviewer give to the declining series out of respect for the original cast?",
+      "expected_answer": "He gave it only two stars."
+    },
+    {
+      "query": "What was the main flaw mentioned by the reviewer in the movie featuring Harvey Keitel?",
+      "expected_answer": "Poor editing, pacing, acting, and the repetition of a mean country song four times."
+    },
+    {
+      "query": "To whom does the reviewer recommend watching the bad Harvey Keitel movie?",
+      "expected_answer": "He recommends it only for Harvey Keitel completists."
+    },
+    {
+      "query": "What was the reviewer's mother's opinion of the movie 'Great Camp'?",
+      "expected_answer": "He mentioned that even his mother loved the movie."
+    },
+    {
+      "query": "What does the humor in the movie 'Phil the Alien' depend on?",
+      "expected_answer": "It depends on the oddness of everything rather than actual jokes."
+    },
+    {
+      "query": "What movie did the reviewer suggest as a better alternative to 'Phil the Alien'?",
+      "expected_answer": "He suggested 'Brother from Another Planet'."
+    },
+    {
+      "query": "What is the scariest scene the reviewer remembers from a movie he watched at age 12?",
+      "expected_answer": "A scene of a giant bird eating men dangling from their parachutes."
+    },
+    {
+      "query": "Why did the reviewer love the movie 'Psycho' when it was released?",
+      "expected_answer": "Because it broke the rules by killing off the star, Janet Leigh, early in the film."
+    },
+    {
+      "query": "Which director bought the rights to the game 'Far Cry' before it was even finished?",
+      "expected_answer": "Director Uwe Boll."
+    },
+    {
+      "query": "Where was the 'Far Cry' movie filmed instead of a tropical island?",
+      "expected_answer": "It was filmed in forests near Vancouver, Canada, that looked like logger woods."
+    },
+    {
+      "query": "Which actor played the role of Jack Carver in the 'Far Cry' movie?",
+      "expected_answer": "Actor Til Schweiger."
+    },
+    {
+      "query": "Why did the reviewer criticize the adaptation of Shakespeare's play in the film?",
+      "expected_answer": "Because he believes perfection cannot be improved and the film was not up to par."
+    },
+    {
+      "query": "Which song did the reviewer admire in the movie about three prisoners?",
+      "expected_answer": "The song 'The Man of Constant Sorrow'."
+    },
+    {
+      "query": "Which famous actor impressed the reviewer in the prisoner movie despite not being a fan?",
+      "expected_answer": "Actor George Clooney."
+    },
+    {
+      "query": "What criticism did the reviewer level at Rosanna Arquette's movie?",
+      "expected_answer": "He described it as amateurish, unbelievable, and looking like a school film project."
+    },
+    {
+      "query": "How did the reviewer compare the 1963 horror remake to the original?",
+      "expected_answer": "He stated it failed to capture the flavor and horror of the original despite modern effects."
+    },
+    {
+      "query": "Which movies did the reviewer accuse this film of stealing scenes from?",
+      "expected_answer": "Lord of the Rings (LOTR), Star Wars, and The Matrix."
+    },
+    {
+      "query": "What is the similarity between the spider scene and Elijah Wood in two different movies?",
+      "expected_answer": "Elijah Wood is the victim in both, where he is drugged and wrapped in spider silk."
+    },
+    {
+      "query": "Where did the reviewer first watch the movie featuring tigers and snow?",
+      "expected_answer": "At the Newbury Cinema in Berkshire, England, in 74/75."
+    },
+    {
+      "query": "What happened to the Newbury Cinema the reviewer used to frequent?",
+      "expected_answer": "It was converted into a fitness club."
+    },
+    {
+      "query": "Why did the reviewer consider the historical film about a Renaissance painter bad?",
+      "expected_answer": "Because the script was boring and the exciting real-life story of the painter was distorted."
+    },
+    {
+      "query": "What nickname did critics give to 90s action movies that imitated 'Die Hard'?",
+      "expected_answer": "The nickname 'Die Hard on a...'."
+    },
+    {
+      "query": "How did the reviewer describe John Lithgow's performance in 'Cliffhanger'?",
+      "expected_answer": "He described it as 'sneery evilness'."
+    },
+    {
+      "query": "What was the criticism of the actresses in the 'B-movie'?",
+      "expected_answer": "They were described as completely unattractive and failed to appear sexy."
+    },
+    {
+      "query": "Which actor carried the 'Rajnikanth' movie on his shoulders for two and a half hours?",
+      "expected_answer": "Actor Rajinikanth."
+    },
+    {
+      "query": "Who composed the music for the Rajinikanth film?",
+      "expected_answer": "Composer A.R. Rahman."
+    },
+    {
+      "query": "What types of movies does the reviewer who criticized the anime prefer?",
+      "expected_answer": "Anime movies, funny B-movies, and Godzilla movies."
+    },
+    {
+      "query": "How did the reviewer describe the transition from live-action to animation in the film?",
+      "expected_answer": "He described it as disorganized, with cheap drawings and bad voices."
+    },
+    {
+      "query": "Why did the reviewer criticize the movie featuring Jennifer Beals?",
+      "expected_answer": "Because her appearance was only for a few minutes and the film was predictable and lacked emotional depth."
+    },
+    {
+      "query": "What was the flaw in casting Cynthia Gibb as Karen Carpenter?",
+      "expected_answer": "Her performance was described as portraying Karen as a naive, simple character who needed a stronger personality."
+    },
+    {
+      "query": "Who played the role of Agnes, Karen Carpenter's mother?",
+      "expected_answer": "Actress Louise Fletcher."
+    },
+    {
+      "query": "How does Jennifer Lopez enter the killer's mind in 'The Cell'?",
+      "expected_answer": "She lies on a lab table and is wrapped in what looks like long 'Twizzlers'."
+    },
+    {
+      "query": "Which awards did the reviewer expect 'The Cell' to be nominated for?",
+      "expected_answer": "Cinematography, Best Costumes, and Best Director."
+    },
+    {
+      "query": "How did the reviewer describe the movie 'WAR, INC'?",
+      "expected_answer": "He described it as a clumsy effort that fails at political satire and romantic comedy."
+    },
+    {
+      "query": "What was the criticism of a Latino family in one of the scenes?",
+      "expected_answer": "They were described as a stereotypical Latino family."
+    },
+    {
+      "query": "Which movie's battle sequence was compared to 'Cold Mountain'?",
+      "expected_answer": "The movie 'Glory' by director Edward Zwick."
+    },
+    {
+      "query": "Who is the hero of 'Cold Mountain' and what is his rank?",
+      "expected_answer": "Confederate soldier Inman, played by Jude Law."
+    },
+    {
+      "query": "What happened to Ada Monroe (Nicole Kidman) on the farm?",
+      "expected_answer": "She transformed from an educated girl into a 'wild animal' due to hard labor."
+    },
+    {
+      "query": "Who is the character who helped Ada restore her farm?",
+      "expected_answer": "The strong character Ruby Thewes, played by Renée Zellweger."
+    }
+  ]

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRAG - XAI System</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">SmartRAG <span>XAI</span></div>
+            <div class="nav-item active" onclick="switchStage('stage-upload', this)">
+                <i class="fas fa-cloud-upload-alt"></i> Data Ingestion
+            </div>
+            <div class="nav-item" onclick="switchStage('stage-rag', this)">
+                <i class="fas fa-brain"></i> RAG Lab
+            </div>
+        </nav>
+
+        <main class="content">
+            <section id="stage-upload" class="stage active">
+                <h2>Ingestion des Données</h2>
+                <div class="card shadow">
+                    <div class="input-group mb-3">
+                        <label class="label-text">ID du Projet :</label>
+                        <input type="text" id="project-name-input" placeholder="Ex: 2" class="custom-input">
+                    </div>
+                    <div class="upload-box" onclick="document.getElementById('file-input').click()">
+                        <input type="file" id="file-input" hidden onchange="updateFileName()">
+                        <i class="fas fa-file-pdf"></i>
+                        <p id="file-name-display">Sélectionnez votre fichier PDF</p>
+                    </div>
+                    <button class="btn-primary" onclick="handleUpload()">Importer le fichier</button>
+                    <div id="upload-status" class="status-msg"></div>
+                </div>
+
+                <div id="process-area" class="card mt-4" style="display: none;">
+                    <h3>Traitement & Segmentation</h3>
+                    <p>Configuration : Chunk=400, Overlap=50</p>
+                    <button class="btn-secondary" onclick="handleProcess()">Démarrer le Chunking</button>
+                    <div id="process-status" class="status-msg"></div>
+                </div>
+            </section>
+
+            <section id="stage-rag" class="stage">
+                <h2>RAG Lab & LLM Analysis</h2>
+                <div class="card shadow">
+                    <div class="row">
+                        <div class="col">
+                            <label class="label-text">Cibler le Projet :</label>
+                            <input type="text" id="rag-project-id" placeholder="ID du Projet (Ex: 2)" class="custom-input highlight">
+                        </div>
+                        <div class="col">
+                            <label class="label-text">Choisir la Phase :</label>
+                            <select id="strategy-selector" class="custom-input">
+                                <option value="bm25">1. BM25 (Keyword Search)</option>
+                                <option value="bert">2. BERT (Semantic Search)</option>
+                                <option value="hybrid">3. Hybrid (BERT + BM25)</option>
+                                <option value="rag" selected>4. RAG (Context + LLM)</option>
+                                <option value="llm">5. LLM Only (Pure Generative)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <label class="label-text">Votre Question :</label>
+                        <textarea id="query-input" rows="3" class="custom-input" placeholder="Posez votre question..."></textarea>
+                    </div>
+                    <button class="btn-primary mt-3" onclick="executeRAG()">Lancer l'Analyse</button>
+                </div>
+
+                <div class="results-container mt-4">
+                    <div class="card answer-box">
+                        <h4>Réponse :</h4>
+                        <div id="rag-answer" class="answer-content">L'IA attend votre question...</div>
+                    </div>
+
+                    <div id="xai-container" class="card mt-3">
+                        <h4>Détails de l'Analyse (XAI) :</h4>
+                        <table id="results-table">
+                            <thead>
+                                <tr><th>#</th><th>Snippet</th><th>BM25</th><th>BERT</th><th>Score</th></tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
